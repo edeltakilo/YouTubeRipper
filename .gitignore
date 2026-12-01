@@ -1,0 +1,7 @@
+# Helper binaries are downloaded by setup.bat
+*.exe
+*.zip
+ffmpeg_tmp/
+
+# Downloaded audio
+*.mp3
